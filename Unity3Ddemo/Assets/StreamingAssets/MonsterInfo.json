@@ -1,0 +1,8 @@
+[
+{"id":1,"res":"Monster/Z1","animator":"Animator/Monster/Aggresive","atk":5,"moveSpeed":3,"roundSpeed":100,"hp":5,"atkOffst":0.8},
+{"id":2,"res":"Monster/Z2","animator":"Animator/Monster/Broken","atk":5,"moveSpeed":3,"roundSpeed":50,"hp":8,"atkOffst":1.2},
+{"id":3,"res":"Monster/Z3","animator":"Animator/Monster/Calm","atk":5,"moveSpeed":2,"roundSpeed":60,"hp":18,"atkOffst":1},
+{"id":4,"res":"Monster/Z4","animator":"Animator/Monster/Crawl","atk":5,"moveSpeed":3,"roundSpeed":150,"hp":6,"atkOffst":0.5},
+{"id":5,"res":"Monster/Z2","animator":"Animator/Monster/Aggresive","atk":5,"moveSpeed":3,"roundSpeed":100,"hp":8,"atkOffst":0.8},
+{"id":6,"res":"Monster/Z3","animator":"Animator/Monster/Crawl","atk":5,"moveSpeed":3,"roundSpeed":100,"hp":6,"atkOffst":0.8}
+]

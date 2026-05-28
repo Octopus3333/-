@@ -1,0 +1,11 @@
+[
+{"id":1,"name":"加农炮1","money":200,"atk":5,"atkRange":4,"offsetTime":1,"nextLev":2,"imgRes":"TowerImg/1-1","res":"Tower/1-1","atkType":1,"eff":"eff/Fire1"},
+{"id":2,"name":"加农炮2","money":300,"atk":10,"atkRange":4,"offsetTime":1,"nextLev":3,"imgRes":"TowerImg/1-2","res":"Tower/1-2","atkType":1,"eff":"eff/Fire1"},
+{"id":3,"name":"加农炮3","money":400,"atk":20,"atkRange":4,"offsetTime":1,"nextLev":0,"imgRes":"TowerImg/1-3","res":"Tower/1-3","atkType":1,"eff":"eff/Fire1"},
+{"id":4,"name":"机枪炮1","money":200,"atk":2,"atkRange":4,"offsetTime":0.2,"nextLev":5,"imgRes":"TowerImg/2-1","res":"Tower/2-1","atkType":1,"eff":"eff/Fire1"},
+{"id":5,"name":"机枪炮2","money":300,"atk":4,"atkRange":4,"offsetTime":0.2,"nextLev":6,"imgRes":"TowerImg/2-2","res":"Tower/2-2","atkType":1,"eff":"eff/Fire1"},
+{"id":6,"name":"机枪炮3","money":400,"atk":6,"atkRange":4,"offsetTime":0.2,"nextLev":0,"imgRes":"TowerImg/2-3","res":"Tower/2-3","atkType":1,"eff":"eff/Fire1"},
+{"id":7,"name":"魔法炮1","money":200,"atk":3,"atkRange":4,"offsetTime":0.5,"nextLev":8,"imgRes":"TowerImg/3-1","res":"Tower/3-1","atkType":2,"eff":"eff/Fire2"},
+{"id":8,"name":"魔法炮2","money":300,"atk":6,"atkRange":4,"offsetTime":0.5,"nextLev":9,"imgRes":"TowerImg/3-2","res":"Tower/3-2","atkType":2,"eff":"eff/Fire2"},
+{"id":9,"name":"魔法炮3","money":400,"atk":9,"atkRange":4,"offsetTime":0.5,"nextLev":0,"imgRes":"TowerImg/3-3","res":"Tower/3-3","atkType":2,"eff":"eff/Fire2"}
+]

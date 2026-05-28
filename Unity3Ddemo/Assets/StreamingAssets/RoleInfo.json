@@ -1,0 +1,8 @@
+[
+{"id":1,"res":"Role/1","atk":5,"tips":"黄实一传","lockMoney":0,"attackType":1,"hitEff":""},
+{"id":2,"res":"Role/2","atk":6,"tips":"不可思议长歌","lockMoney":50,"attackType":2,"hitEff":"eff/2"},
+{"id":3,"res":"Role/3","atk":8,"tips":"鼠(原)神","lockMoney":100,"attackType":2,"hitEff":"eff/2"},
+{"id":4,"res":"Role/4","atk":4,"tips":"迷幻可颂荔枝","lockMoney":150,"attackType":2,"hitEff":"eff/2"},
+{"id":5,"res":"Role/5","atk":2,"tips":"二等兵披萨","lockMoney":250,"attackType":2,"hitEff":"eff/2"},
+{"id":6,"res":"Role/6","atk":18,"tips":"Xiang猫武魂真身","lockMoney":300,"attackType":2,"hitEff":"eff/1"}
+]

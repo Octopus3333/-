@@ -1,0 +1,5 @@
+[
+{"id":1,"imgRes":"SceneImg/GameScene1","name":"英雄墓地","sceneName":"GameScene1","tips":"谁将在此沉睡...谁将在此醒来...","money":200,"towerHp":100},
+{"id":2,"imgRes":"SceneImg/GameScene2","name":"疯狂森林","sceneName":"GameScene1","tips":"荆棘密布，行尸走肉...","money":200,"towerHp":100},
+{"id":3,"imgRes":"SceneImg/GameScene3","name":"熔岩旱土","sceneName":"GameScene1","tips":"一片焦土...","money":200,"towerHp":100}
+]
